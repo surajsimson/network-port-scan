@@ -1,0 +1,25 @@
+# Risk Assessment: Local Network Scan (private /24 network)
+
+## Summary
+A TCP SYN scan of a private /24 network found 3 live hosts and one open port in total.
+
+## Findings
+
+| # | Host | Port / Service | Risk level | Why it matters | Recommendation |
+|---|---|---|---|---|---|
+| 1 | Gateway | 53/tcp, DNS (dnsmasq 2.51) | Medium | Very old version (around 2010) with known vulnerabilities, including memory corruption and DNS cache poisoning issues fixed in later releases. Reachable by every device on the network. | Update the gateway firmware/OS. Restrict DNS to local clients. Disable zone transfers. |
+| 2 | Host A | None (all 1000 ports filtered) | Low | A firewall silently drops unsolicited traffic, so no services are exposed. | Keep the firewall enabled. |
+| 3 | Host B (my Kali VM) | None (all 1000 ports filtered) | Low | No services exposed. | Keep the firewall enabled. |
+
+## Notes and limitations
+- The risk level for finding 1 is based on the version string from the service banner. Vendors sometimes backport fixes without changing the version, so the real exposure may be lower.
+- No exploitation was attempted. The assessment is based only on scan output.
+- Only the 1000 most common TCP ports were scanned. UDP and the remaining TCP ports were not checked.
+- Filtered hosts could still run services on ports that were not scanned.
+
+## General recommendations
+1. Close ports and services that are not needed.
+2. Keep firmware and software updated.
+3. Use a strong WPA2/WPA3 password to control who joins the network.
+4. Keep host firewalls enabled.
+5. Re-scan after changes to confirm the exposure is reduced.
