@@ -56,3 +56,10 @@ I captured traffic on eth0 while running a SYN scan against the gateway.
 ## Files
 - `scan_results.txt`: Nmap SYN scan of 10.141.171.0/24
 - `version_scan.txt`: service version scan of the gateway
+## Key Concepts
+- **Port scanning:** probing a host to find which ports are open, closed or filtered.
+- **TCP SYN scan (`-sS`):** sends a SYN packet and reads the reply. SYN/ACK means open, RST means closed, and no reply means filtered. Nmap then sends RST, so the handshake is never completed (a "half-open" scan).
+- **IP ranges:** a CIDR range such as `10.141.171.0/24` covers 256 addresses (the first 24 bits identify the network, the last 8 identify devices).
+- **Network reconnaissance:** collecting information about a network (live hosts, open ports, services) before assessing its security.
+- **Open ports:** ports where a service is listening for connections. Each one is a possible entry point and should only be open if needed.
+- **Network security basics:** close unused ports, keep software patched, use firewalls and strong credentials, and prefer encrypted protocols.
