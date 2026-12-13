@@ -1,5 +1,5 @@
-# Nmap 7.99 scan initiated Sun Dec 13 01:55:36 2026 as: /usr/lib/nmap/nmap -sS -sV -p 53 -oN version_scan.txt 10.141.171.86
-Nmap scan report for 10.141.171.86
+# Nmap 7.99 scan initiated Sun Dec 13 01:55:36 2026 as: /usr/lib/nmap/nmap -sS -sV -p 53 -oN version_scan.txt XX.XXX.XXX.XX
+Nmap scan report for XX.XXX.XXX.XX
 Host is up (0.0087s latency).
 
 PORT   STATE SERVICE VERSION
