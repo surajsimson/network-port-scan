@@ -1,0 +1,20 @@
+# Nmap 7.99 scan initiated Sun Dec 13 01:50:07 2026 as: /usr/lib/nmap/nmap -sS -oN scan_results.txt 10.141.171.0/24
+Nmap scan report for 10.141.171.86
+Host is up (0.0068s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE
+53/tcp open  domain
+MAC Address: XX:XX:XX:XX:XX:XX (Unknown)
+
+Nmap scan report for 10.141.171.121
+Host is up (0.00046s latency).
+All 1000 scanned ports on 10.141.171.121 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+MAC Address: XX:XX:XX:XX:XX:XX (WNC)
+
+Nmap scan report for 10.141.171.204
+Host is up.
+All 1000 scanned ports on 10.141.171.204 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+# Nmap done at Sun Dec 13 01:53:43 2026 -- 256 IP addresses (3 hosts up) scanned in 215.70 seconds
